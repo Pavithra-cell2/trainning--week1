@@ -1,2 +1,3 @@
-#trainning--week1
-status: Second Branch
+#trainiing--week1
+
+status: Conflict Resolved
